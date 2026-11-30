@@ -8,7 +8,7 @@ import { insights } from "@/content/insights";
 import { Testimonials } from "@/components/testimonials";
 import { HeroSlides } from "@/components/hero-slides";
 import { InsightRow } from "@/components/insight-card";
-import { ContactStrip, Label, Photo, TextLink, ValueTitle } from "@/components/ui";
+import { ButtonLink, ContactStrip, Label, Photo, TextLink, ValueTitle } from "@/components/ui";
 
 const latest = [
   insights[0],
@@ -91,8 +91,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Practice areas: a plain index of every area, grouped */}
-      <section className="section">
+      {/* Practice areas: one card per group */}
+      <section className="section bg-ivory">
         <div className="container-page">
           <div className="grid gap-6 md:grid-cols-[1fr_1.2fr] md:gap-16">
             <h2 className="h2">Practice Areas</h2>
@@ -100,26 +100,45 @@ export default function Home() {
               We bring to the table a combination of deep industry knowledge and expert perspectives from other industries.
             </p>
           </div>
-          <div className="mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-            {practiceGroups.map((g) => (
-              <div key={g.id} className="border-t border-ink pt-5">
-                <h3 className="text-sm font-medium text-stone">{g.label}</h3>
-                <ul className="mt-4 space-y-3">
-                  {practiceAreas
-                    .filter((p) => p.group === g.id)
-                    .map((p) => (
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {practiceGroups.map((g, gi) => {
+              const items = practiceAreas.filter((p) => p.group === g.id);
+              return (
+                <div
+                  key={g.id}
+                  className="group/card relative flex flex-col overflow-hidden rounded-2xl border border-line bg-white p-6 transition-[box-shadow,border-color,translate] duration-300 hover:-translate-y-0.5 hover:border-bordeaux/30 hover:shadow-[0_22px_44px_-30px_rgba(116,36,31,0.45)] md:p-7"
+                >
+                  <span aria-hidden className="absolute inset-x-0 top-0 h-1 bg-bordeaux" />
+                  <div className="flex items-start justify-between gap-4">
+                    <div>
+                      <p className="text-xs font-semibold tracking-[0.14em] text-bordeaux uppercase">{String(gi + 1).padStart(2, "0")}</p>
+                      <h3 className="mt-2 font-display text-[1.6rem] leading-tight font-semibold">{g.label}</h3>
+                    </div>
+                    <span className="mt-1 rounded-full bg-blush px-2.5 py-1 text-xs font-semibold text-bordeaux">
+                      {items.length} {items.length === 1 ? "area" : "areas"}
+                    </span>
+                  </div>
+                  <ul className="mt-5 divide-y divide-line border-t border-line">
+                    {items.map((p) => (
                       <li key={p.slug}>
                         <Link
                           href={`/service/${p.slug}`}
-                          className="font-serif text-[1.125rem] leading-snug decoration-bordeaux/40 underline-offset-4 hover:text-bordeaux hover:underline"
+                          className="group flex items-center justify-between gap-4 py-3 font-display text-[1.2rem] leading-snug font-semibold text-ink transition-colors hover:text-bordeaux"
                         >
                           {p.title}
+                          <span aria-hidden className="flex-none text-bordeaux/60 transition-transform duration-200 group-hover:translate-x-1 group-hover:text-bordeaux">
+                            →
+                          </span>
                         </Link>
                       </li>
                     ))}
-                </ul>
-              </div>
-            ))}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
+          <div className="mt-10">
+            <ButtonLink href="/practice-areas">All practice areas</ButtonLink>
           </div>
         </div>
       </section>

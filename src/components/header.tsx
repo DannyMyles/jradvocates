@@ -13,7 +13,7 @@ import { BtnBadge } from "./ui";
 function hasDarkHero(path: string) {
   return (
     path === "/" ||
-    ["/about-us", "/practice-areas", "/our-team", "/insights", "/join-us"].includes(path) ||
+    ["/about-us", "/contacts", "/practice-areas", "/our-team", "/insights", "/join-us"].includes(path) ||
     ["/service/", "/team/"].some((p) => path.startsWith(p))
   );
 }

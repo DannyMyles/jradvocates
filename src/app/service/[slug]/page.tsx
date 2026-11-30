@@ -88,7 +88,7 @@ export default async function ServicePage({ params }: Props) {
                 <ul className={cx("mt-5 grid gap-x-10 border-t border-ink", helps.some((h) => h.text) ? "" : "sm:grid-cols-2")}>
                   {helps.map((h) => (
                     <li key={h.title} className="border-b border-line py-4">
-                      <p className={h.text ? "h4" : "font-serif text-[1.0625rem]"}>{h.title}</p>
+                      <p className={h.text ? "h4" : "text-[1.0625rem] font-medium"}>{h.title}</p>
                       {h.text && <p className="mt-2 text-[0.9375rem] text-body">{h.text}</p>}
                     </li>
                   ))}
@@ -150,7 +150,7 @@ export default async function ServicePage({ params }: Props) {
                     <li key={r.slug}>
                       <Link
                         href={`/service/${r.slug}`}
-                        className="font-serif text-[1.0625rem] decoration-bordeaux/40 underline-offset-4 hover:text-bordeaux hover:underline"
+                        className="text-[1.0625rem] font-medium decoration-bordeaux/40 underline-offset-4 hover:text-bordeaux hover:underline"
                       >
                         {r.title}
                       </Link>

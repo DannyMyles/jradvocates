@@ -8,11 +8,10 @@ function isExternal(href: string) {
   return href.startsWith("tel:") || href.startsWith("mailto:") || href.startsWith("http");
 }
 
-/** Button-styled link. `variant` maps to the .btn-* classes in globals.css. */
-/** The round arrow badge at the end of a pill button. */
+/** The round arrow badge at the end of a pill button. A diagonal arrow turns to point straight on hover. */
 export function BtnBadge({ arrow = "↗" }: { arrow?: string }) {
   return (
-    <span className="btn-badge" aria-hidden>
+    <span className={cx("btn-badge", arrow === "↗" && "btn-badge-diagonal")} aria-hidden>
       {arrow}
     </span>
   );
@@ -226,7 +225,7 @@ export function ContactStrip({ title = "Speak to Us About Your Matter" }: { titl
               </IconBadge>
               Call
             </dt>
-            <dd className="mt-3 font-serif text-lg">
+            <dd className="mt-3 text-[1.0625rem] font-medium">
               <a href={site.phoneHref} className="hover:text-bordeaux">
                 {site.phone}
               </a>
@@ -240,7 +239,7 @@ export function ContactStrip({ title = "Speak to Us About Your Matter" }: { titl
               </IconBadge>
               Email
             </dt>
-            <dd className="mt-3 font-serif text-lg [overflow-wrap:anywhere]">
+            <dd className="mt-3 text-[1.0625rem] font-medium [overflow-wrap:anywhere]">
               <a href={`mailto:${site.email}`} className="hover:text-bordeaux">
                 {site.email}
               </a>
@@ -253,7 +252,7 @@ export function ContactStrip({ title = "Speak to Us About Your Matter" }: { titl
               </IconBadge>
               Visit
             </dt>
-            <dd className="mt-3 font-serif text-lg">
+            <dd className="mt-3 text-[1.0625rem] font-medium">
               <a href={site.address.mapsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-bordeaux">
                 {site.address.building}
               </a>

@@ -105,7 +105,7 @@ export default function AboutPage() {
           </div>
           <ul className="grid gap-x-10 border-t border-ink sm:grid-cols-2">
             {sectors.map((s) => (
-              <li key={s} className="border-b border-line py-3.5 font-serif text-[1.0625rem]">
+              <li key={s} className="border-b border-line py-3.5 text-[1.0625rem] font-medium">
                 {s}
               </li>
             ))}

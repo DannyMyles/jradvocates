@@ -93,19 +93,34 @@ export function PracticeBrowser() {
             key={g.id}
             id={g.id}
             aria-labelledby={`${g.id}-title`}
-            className="grid scroll-mt-28 gap-6 border-b border-line py-10 md:grid-cols-[1fr_2.4fr] md:gap-12 md:py-12"
+            className="grid scroll-mt-28 gap-6 border-b border-line py-10 md:grid-cols-[1fr_2.6fr] md:gap-12 md:py-12"
           >
-            <h2 id={`${g.id}-title`} className="h3">
-              {g.label}
-            </h2>
-            <ul className="grid gap-x-10 sm:grid-cols-2">
+            <div className="md:sticky md:top-28 md:self-start">
+              <span aria-hidden className="block h-1 w-10 rounded-full bg-bordeaux" />
+              <h2 id={`${g.id}-title`} className="h3 mt-4">
+                {g.label}
+              </h2>
+              <p className="mt-2 text-sm text-stone">
+                {g.items.length} {g.items.length === 1 ? "practice area" : "practice areas"}
+              </p>
+            </div>
+            <ul className="grid gap-4 sm:grid-cols-2">
               {g.items.map((p) => (
-                <li key={p.slug} className="border-t border-line first:border-t-0 sm:[&:nth-child(2)]:border-t-0">
-                  <Link href={`/service/${p.slug}`} className="group block py-5">
-                    <span className="h4 block decoration-bordeaux/40 underline-offset-4 group-hover:text-bordeaux group-hover:underline">
-                      {p.title}
+                <li key={p.slug}>
+                  <Link
+                    href={`/service/${p.slug}`}
+                    className="group flex h-full flex-col rounded-2xl border border-line bg-white p-6 transition-[box-shadow,border-color,translate] duration-300 hover:-translate-y-0.5 hover:border-bordeaux/30 hover:shadow-[0_22px_44px_-30px_rgba(116,36,31,0.45)]"
+                  >
+                    <span className="flex items-start justify-between gap-4">
+                      <span className="h4 group-hover:text-bordeaux">{p.title}</span>
+                      <span
+                        aria-hidden
+                        className="grid h-8 w-8 flex-none place-items-center rounded-full bg-blush text-sm text-bordeaux transition-[rotate,background-color,color] duration-200 group-hover:rotate-45 group-hover:bg-bordeaux group-hover:text-white"
+                      >
+                        ↗
+                      </span>
                     </span>
-                    <span className="mt-1.5 block text-[0.9375rem] text-stone">{p.summary}</span>
+                    <span className="mt-2 block text-[0.9375rem] leading-relaxed text-stone">{p.summary}</span>
                   </Link>
                 </li>
               ))}

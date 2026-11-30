@@ -4,7 +4,7 @@ import { ContactForm } from "@/components/contact-form";
 import { OpenNow } from "@/components/open-now";
 import { MapEmbed } from "@/components/map-embed";
 import { ClockIcon, IconBadge, MailboxIcon, MailIcon, MapPinIcon, PhoneIcon } from "@/components/icons";
-import { PageHeader } from "@/components/ui";
+import { PhotoHeader } from "@/components/photo-header";
 
 export const metadata: Metadata = {
   title: "Contacts",
@@ -51,13 +51,17 @@ export default function ContactsPage() {
 
   return (
     <>
-      <PageHeader
+      <PhotoHeader
         crumbs={[{ href: "/", label: "Home" }, { label: "Contacts" }]}
+        kicker="Get in touch"
         title="We would like to work with you."
         intro="Tell us about your matter and the right person will get back to you within one business day."
+        image="/images/hero/office-reception.jpg"
+        alt="The JR Advocates reception"
+        position="22% center"
       />
-      <section className="container-page pb-14 md:pb-[72px]">
-        <div className="grid gap-12 border-t border-ink pt-10 md:grid-cols-[1fr_1.5fr] md:gap-20 md:pt-12">
+      <section className="container-page py-14 md:py-[72px]">
+        <div className="grid gap-12 md:grid-cols-[1fr_1.5fr] md:gap-20">
           <dl className="space-y-6">
             {details.map((d) => (
               <div key={d.label}>
@@ -65,7 +69,7 @@ export default function ContactsPage() {
                   <IconBadge>{d.icon}</IconBadge>
                   {d.label}
                 </dt>
-                <dd className="-mt-2.5 pl-14 font-serif text-[1.125rem] leading-snug [overflow-wrap:anywhere] [&_a]:decoration-bordeaux/40 [&_a]:underline-offset-4 [&_a:hover]:text-bordeaux [&_a:hover]:underline">
+                <dd className="-mt-2.5 pl-14 text-[1.0625rem] leading-snug font-medium [overflow-wrap:anywhere] [&_a]:decoration-bordeaux/40 [&_a]:underline-offset-4 [&_a:hover]:text-bordeaux [&_a:hover]:underline">
                   {d.body}
                 </dd>
               </div>

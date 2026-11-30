@@ -163,7 +163,7 @@ export function HeroSlides({ slides }: { slides: HeroSlide[] }) {
                   className={cx("col-start-1 row-start-1", !shown(i) && "invisible", i !== index && "pointer-events-none")}
                   style={{ animation: textAnim(i) }}
                 >
-                  <p className="label text-[1.125rem]">{s.kicker}</p>
+                  <p className="label">{s.kicker}</p>
                   <Heading className="display">{s.title}</Heading>
                   <p className="mt-6 max-w-[34rem] text-[1.0625rem] leading-relaxed text-[#eddcd9]">{s.text}</p>
                 </div>

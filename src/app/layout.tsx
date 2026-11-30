@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Newsreader, Public_Sans } from "next/font/google";
+import { Cormorant_Garamond, Inter } from "next/font/google";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { QuickActions } from "@/components/quick-actions";
@@ -9,27 +9,17 @@ import { site } from "@/lib/site";
 import { JsonLd, firmSchema } from "@/lib/structured-data";
 import "./globals.css";
 
-/** Variable serif with an optical-size axis: refined display forms at headline sizes, sturdy text forms at body sizes. */
-const newsreader = Newsreader({
-  variable: "--font-newsreader",
-  style: "normal",
-  axes: ["opsz"],
+/** Headings, team member names and practice area titles (600). */
+const cormorant = Cormorant_Garamond({
+  variable: "--font-cormorant",
+  weight: ["500", "600", "700"],
   subsets: ["latin"],
   display: "swap",
 });
 
-/** Italic is only used for the small kicker labels, so it is not preloaded (keeps bandwidth for the hero photo). */
-const newsreaderItalic = Newsreader({
-  variable: "--font-newsreader-italic",
-  style: "italic",
-  axes: ["opsz"],
-  subsets: ["latin"],
-  display: "swap",
-  preload: false,
-});
-
-const publicSans = Public_Sans({
-  variable: "--font-public-sans",
+/** Body, navigation, buttons and labels. */
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
   display: "swap",
 });
@@ -55,7 +45,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${newsreader.variable} ${newsreaderItalic.variable} ${publicSans.variable}`}>
+    <html lang="en" className={`${cormorant.variable} ${inter.variable}`}>
       <body>
         <noscript>
           <style>{`.reveal{opacity:1;translate:none}`}</style>

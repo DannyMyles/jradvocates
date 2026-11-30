@@ -20,9 +20,9 @@
   --color-gold-light: #e9d29a;
   --color-muted-dark: #d8bdb8;
 
-  --font-display: var(--font-newsreader), Georgia, serif;
-  --font-serif: var(--font-newsreader), Georgia, serif;
-  --font-sans: var(--font-public-sans), system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
 
   --radius-xs: 2px;
   --radius-sm: 3px;
@@ -91,28 +91,26 @@
 
   /* type */
   .display {
-    @apply font-display text-[clamp(2.75rem,5.2vw,4.9rem)] leading-[1.02] font-normal tracking-[-0.022em] text-pretty;
+    @apply font-display text-[clamp(3rem,5.6vw,5.3rem)] leading-[1.02] font-semibold tracking-[-0.01em] text-pretty;
   }
   .h1 {
-    @apply font-display text-[clamp(2.3rem,4.4vw,3.9rem)] leading-[1.05] font-normal tracking-[-0.018em] text-balance;
+    @apply font-display text-[clamp(2.5rem,4.8vw,4.25rem)] leading-[1.04] font-semibold tracking-[-0.008em] text-balance;
   }
   .h2 {
-    @apply font-display text-[clamp(1.85rem,3vw,2.7rem)] leading-[1.1] font-normal tracking-[-0.012em] text-balance;
+    @apply font-display text-[clamp(2.05rem,3.3vw,3rem)] leading-[1.1] font-semibold tracking-[-0.005em] text-balance;
   }
   .h3 {
-    @apply font-serif text-[1.4rem] leading-[1.28] font-normal tracking-[-0.005em];
+    @apply font-serif text-[1.6rem] leading-[1.2] font-semibold;
   }
   .h4 {
-    @apply font-serif text-lg leading-[1.35] font-normal;
+    @apply font-serif text-[1.3rem] leading-[1.25] font-semibold;
   }
   .lead {
-    @apply font-serif text-[1.25rem] leading-[1.55] text-[#3d3735];
+    @apply font-sans text-[1.1875rem] leading-[1.65] text-[#3d3735];
   }
   /* small italic kicker above headings */
   .label {
-    @apply mb-3 block text-[1.0625rem] text-bordeaux italic;
-    font-family: var(--font-newsreader-italic), var(--font-newsreader), Georgia, serif;
-    font-optical-sizing: auto;
+    @apply mb-3 block font-sans text-[0.8125rem] font-medium tracking-[0.14em] text-bordeaux uppercase;
   }
   .on-dark .label {
     @apply text-gold-light;
@@ -127,10 +125,13 @@
     @apply pr-2 pl-6;
   }
   .btn-badge {
-    @apply inline-grid h-8 w-8 flex-none place-items-center rounded-full bg-blush text-sm leading-none text-bordeaux transition-[translate,background-color,color] duration-200;
+    @apply inline-grid h-8 w-8 flex-none place-items-center rounded-full bg-blush text-sm leading-none text-bordeaux transition-[translate,rotate,background-color,color] duration-200;
   }
   .btn:hover .btn-badge {
     @apply translate-x-0.5 bg-white/15 text-white;
+  }
+  .btn:hover .btn-badge-diagonal {
+    @apply rotate-45;
   }
   .btn-primary .btn-badge,
   .btn-ghost-light .btn-badge {
@@ -160,7 +161,7 @@
 
   /* media frame used for every photo */
   .media {
-    @apply relative overflow-hidden rounded-sm bg-sand;
+    @apply relative overflow-hidden rounded-2xl bg-sand;
   }
   .media img {
     @apply object-cover;
