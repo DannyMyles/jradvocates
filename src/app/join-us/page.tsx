@@ -80,7 +80,7 @@ export default function JoinPage() {
         <ul className="container-page mt-12 grid gap-5 md:grid-cols-3">
           {culturePoints.map((c, i) => (
             <li key={c.title} className="rounded-2xl border border-line bg-ivory p-6 md:p-7">
-              <span className="font-display text-[1.75rem] leading-none font-medium text-bordeaux">
+              <span className="font-display text-[1.75rem] leading-none font-semibold text-bordeaux">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <h3 className="h4 mt-4">{c.title}</h3>

@@ -48,10 +48,10 @@
     font-feature-settings: "kern", "liga", "calt";
     text-rendering: optimizeLegibility;
   }
-  /* Newsreader's optical-size axis: display forms at large sizes, text forms at small. */
+  /* Cormorant Garamond is always set at 600 (the brand type spec); utilities like font-bold still override. */
   .font-serif,
   .font-display {
-    font-optical-sizing: auto;
+    font-weight: 600;
   }
   p,
   li,
@@ -235,7 +235,7 @@
   }
   .prose-jr h2,
   .prose-jr h3 {
-    @apply mt-[1.8em] font-serif leading-[1.3] text-ink;
+    @apply mt-[1.8em] font-serif leading-[1.3] font-semibold text-ink;
   }
   .prose-jr h2 {
     @apply text-[1.6rem];
