@@ -108,7 +108,6 @@ export default function Home() {
                   key={g.id}
                   className="group/card relative flex flex-col overflow-hidden rounded-2xl border border-line bg-white p-6 transition-[box-shadow,border-color,translate] duration-300 hover:-translate-y-0.5 hover:border-bordeaux/30 hover:shadow-[0_22px_44px_-30px_rgba(116,36,31,0.45)] md:p-7"
                 >
-                  <span aria-hidden className="absolute inset-x-0 top-0 h-1 bg-bordeaux" />
                   <div className="flex items-start justify-between gap-4">
                     <div>
                       <p className="text-xs font-semibold tracking-[0.14em] text-bordeaux uppercase">{String(gi + 1).padStart(2, "0")}</p>
