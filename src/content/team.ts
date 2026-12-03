@@ -37,7 +37,7 @@ export const team: TeamMember[] = [
     "credentials": "CPM (MTI), LL.B, Dip. KSL",
     "image": "/images/team/josephine-righa.jpg",
     "profileImage": "/images/hero/josephine-at-desk.jpg",
-    "linkedin": "https://bit.ly/3b4VMmf",
+    "linkedin": "https://www.linkedin.com/in/josephine-righa-88511125/",
     "bio": [
       {
         "type": "p",
@@ -133,7 +133,7 @@ export const team: TeamMember[] = [
     "credentials": "CPA",
     "image": "/images/team/geoffrey-gitau.jpg",
     "profileImage": "/images/team/geoffrey-gitau.jpg",
-    "linkedin": "https://bit.ly/3vM0NrD",
+    "linkedin": "https://www.linkedin.com/in/cpa-geoffrey-gitau-35a06426/",
     "bio": [
       {
         "type": "p",
@@ -171,7 +171,7 @@ export const team: TeamMember[] = [
     "credentials": "",
     "image": "/images/team/salome-kariuki.jpg",
     "profileImage": "/images/team/salome-kariuki.jpg",
-    "linkedin": "https://bit.ly/3nZLKrO",
+    "linkedin": "https://www.linkedin.com/in/salome-njoki-kariuki-3903421a5/",
     "bio": [
       {
         "type": "p",

@@ -690,11 +690,6 @@ export const insights: Insight[] = [
           "Pay as you Earn (PAYE) Tax Relief: 100 % Tax Relief for resident individuals earning a gross monthly income of up to Kshs. 24,000 (Kshs.288,000 p.a.) by introducing personal relief of Kshs. 2,400 p.m (Kshs.28, 800 p.a.) The individual resident tax relief effectively rises from the previous Kshs.16,896 per year (or KES 1,408 per month) and applies to all the employees.",
           "Reduction of Income Tax Reduction of Resident Income Tax (Corporation Tax) from 30% to 25%. However, the non-resident companies and branches will still be taxed at 37.5%"
         ]
-      },
-      {
-        "type": "link",
-        "text": "Read more",
-        "href": "https://www.gitauauditors.co.ke/the-tax-laws-amendment-act-2020/gitau-co-new-tax-act-review-2/"
       }
     ]
   }

@@ -8,6 +8,8 @@ import { PhotoHeader } from "@/components/photo-header";
 
 export const metadata: Metadata = {
   title: "Contacts",
+  // ?area= variants pre-fill the form; they are the same page for search engines.
+  alternates: { canonical: "/contacts" },
   description: `Contact JR Advocates at ${site.address.short}. Call ${site.phone} or email ${site.email}.`,
 };
 
