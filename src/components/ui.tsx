@@ -17,7 +17,7 @@ export function ArrowIcon({ className }: { className?: string }) {
   );
 }
 
-/** The round arrow badge at the end of a pill button. A diagonal arrow (↗) turns to point straight on hover. */
+/** The arrow badge at the end of a button. A diagonal arrow (↗) turns to point straight on hover. */
 export function BtnBadge({ arrow = "↗" }: { arrow?: string }) {
   const diagonal = arrow === "↗";
   return (
@@ -27,7 +27,7 @@ export function BtnBadge({ arrow = "↗" }: { arrow?: string }) {
   );
 }
 
-/** Pill-shaped button link. `variant` maps to the .btn-* classes in globals.css; `arrow={null}` drops the badge. */
+/** Button link. `variant` maps to the .btn-* classes in globals.css; `arrow={null}` drops the badge. */
 export function ButtonLink({
   href,
   children,

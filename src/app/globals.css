@@ -121,23 +121,27 @@
   }
 
   /* buttons */
-  /* Pill buttons; an optional round arrow badge sits at the right end (see ButtonLink). */
+  /* Square-cornered buttons; an optional arrow badge sits at the right end (see ButtonLink). */
   .btn {
-    @apply inline-flex min-h-12 items-center justify-center gap-3 rounded-full border border-ink px-6 py-2 font-ui text-[0.875rem] font-semibold whitespace-nowrap text-ink transition-colors duration-200 hover:bg-ink hover:text-white disabled:cursor-not-allowed disabled:opacity-60;
+    @apply inline-flex min-h-12 items-center justify-center gap-3 rounded-none border border-ink px-6 py-2 font-ui text-[0.875rem] font-semibold whitespace-nowrap text-ink transition-colors duration-200 hover:bg-ink hover:text-white disabled:cursor-not-allowed disabled:opacity-60;
   }
   .btn:has(.btn-badge) {
     @apply pr-2 pl-6;
   }
   .btn-badge {
-    @apply inline-grid h-8 w-8 flex-none place-items-center rounded-full bg-blush text-sm leading-none text-bordeaux transition-[translate,rotate,background-color,color] duration-200;
+    @apply inline-grid h-8 w-8 flex-none place-items-center rounded-none bg-blush text-sm leading-none text-bordeaux transition-[translate,rotate,background-color,color] duration-200;
   }
   .btn:hover .btn-badge {
     @apply translate-x-0.5 bg-white/15 text-white;
   }
-  .btn-badge-diagonal {
+  /* Only the arrow turns: tilted up-right at rest, straight on hover. The square badge itself never rotates. */
+  .btn-badge svg {
+    @apply transition-[rotate] duration-200;
+  }
+  .btn-badge-diagonal svg {
     @apply -rotate-45;
   }
-  .btn:hover .btn-badge-diagonal {
+  .btn:hover .btn-badge-diagonal svg {
     @apply rotate-0;
   }
   .btn-primary .btn-badge,
@@ -179,7 +183,7 @@
     @apply rounded-xs border border-line bg-white px-3.5 py-2 text-sm font-medium text-stone transition-colors hover:border-bordeaux hover:text-bordeaux aria-pressed:border-bordeaux aria-pressed:bg-bordeaux aria-pressed:text-white;
   }
 
-  /* Form fields: softly rounded (10px, between the 3px photos and the pill buttons).
+  /* Form fields: softly rounded (10px).
      A light border plus a faint warm fill keeps each field visible; hover darkens the
      border and focus adds the Bordeaux ring, so the active field is always unmistakable. */
   .input {

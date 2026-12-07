@@ -37,7 +37,7 @@ export function NewsletterForm() {
 
   return (
     <form onSubmit={onSubmit} noValidate className="mt-3.5">
-      <div className="flex rounded-full border border-white/25 bg-white/5 p-1 pl-2 focus-within:border-gold-light">
+      <div className="flex rounded-none border border-white/25 bg-white/5 p-1 pl-2 focus-within:border-gold-light">
         <label htmlFor="newsletter-email" className="sr-only">
           Email address
         </label>
