@@ -8,11 +8,21 @@ function isExternal(href: string) {
   return href.startsWith("tel:") || href.startsWith("mailto:") || href.startsWith("http");
 }
 
-/** The round arrow badge at the end of a pill button. A diagonal arrow turns to point straight on hover. */
-export function BtnBadge({ arrow = "↗" }: { arrow?: string }) {
+/** Arrow drawn as SVG so it looks the same in every font (Montserrat has no arrow glyphs). Pointing right by default. */
+export function ArrowIcon({ className }: { className?: string }) {
   return (
-    <span className={cx("btn-badge", arrow === "↗" && "btn-badge-diagonal")} aria-hidden>
-      {arrow}
+    <svg aria-hidden viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" className={cx("h-3.5 w-3.5", className)}>
+      <path d="M3 8h10M9 4l4 4-4 4" />
+    </svg>
+  );
+}
+
+/** The round arrow badge at the end of a pill button. A diagonal arrow (↗) turns to point straight on hover. */
+export function BtnBadge({ arrow = "↗" }: { arrow?: string }) {
+  const diagonal = arrow === "↗";
+  return (
+    <span className={cx("btn-badge", diagonal && "btn-badge-diagonal")} aria-hidden>
+      {diagonal || arrow === "→" ? <ArrowIcon /> : arrow}
     </span>
   );
 }
@@ -82,7 +92,7 @@ export function TextLink({ href, children, className }: { href: string; children
 export function ValueTitle({ title, className }: { title: string; className?: string }) {
   return (
     <span className={className}>
-      <span className="mr-[0.04em] font-display text-[1.45em] leading-none font-bold text-bordeaux">{title[0]}</span>
+      <span className="mr-[0.03em] font-serif text-[1.35em] leading-none font-bold text-bordeaux">{title[0]}</span>
       {title.slice(1)}
     </span>
   );

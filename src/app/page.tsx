@@ -8,7 +8,7 @@ import { insights } from "@/content/insights";
 import { Testimonials } from "@/components/testimonials";
 import { HeroSlides } from "@/components/hero-slides";
 import { InsightRow } from "@/components/insight-card";
-import { ButtonLink, ContactStrip, Label, Photo, TextLink, ValueTitle } from "@/components/ui";
+import { ArrowIcon, ButtonLink, ContactStrip, Label, Photo, TextLink, ValueTitle } from "@/components/ui";
 
 const latest = [
   insights[0],
@@ -111,7 +111,7 @@ export default function Home() {
                   <div className="flex items-start justify-between gap-4">
                     <div>
                       <p className="text-xs font-semibold tracking-[0.14em] text-bordeaux uppercase">{String(gi + 1).padStart(2, "0")}</p>
-                      <h3 className="mt-2 font-display text-[1.6rem] leading-tight font-semibold">{g.label}</h3>
+                      <h3 className="mt-2 font-serif text-[1.35rem] leading-tight font-semibold">{g.label}</h3>
                     </div>
                     <span className="mt-1 rounded-full bg-blush px-2.5 py-1 text-xs font-semibold text-bordeaux">
                       {items.length} {items.length === 1 ? "area" : "areas"}
@@ -122,12 +122,10 @@ export default function Home() {
                       <li key={p.slug}>
                         <Link
                           href={`/service/${p.slug}`}
-                          className="group flex items-center justify-between gap-4 py-3 font-display text-[1.2rem] leading-snug font-semibold text-ink transition-colors hover:text-bordeaux"
+                          className="group flex items-center justify-between gap-4 py-3 font-serif text-[1.0625rem] leading-snug font-medium text-ink transition-colors hover:text-bordeaux"
                         >
                           {p.title}
-                          <span aria-hidden className="flex-none text-bordeaux/60 transition-transform duration-200 group-hover:translate-x-1 group-hover:text-bordeaux">
-                            →
-                          </span>
+                          <ArrowIcon className="h-4 w-4 flex-none text-bordeaux/60 transition-transform duration-200 group-hover:translate-x-1 group-hover:text-bordeaux" />
                         </Link>
                       </li>
                     ))}

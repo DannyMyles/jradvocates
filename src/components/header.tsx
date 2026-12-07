@@ -88,7 +88,7 @@ export function Header() {
             />
           </Link>
 
-          <nav aria-label="Main" className="hidden gap-8 text-[0.9375rem] font-medium xl:flex">
+          <nav aria-label="Main" className="hidden gap-8 font-ui text-[0.875rem] font-medium xl:flex">
             {nav.map((item) => {
               const active = isActive(path, item.href);
               return (
@@ -173,7 +173,7 @@ export function Header() {
                     aria-current={active ? "page" : undefined}
                     style={{ transitionDelay: open ? `${60 + i * 40}ms` : "0ms" }}
                     className={cx(
-                      "block border-b border-white/15 py-3.5 text-[1.375rem] font-medium transition-[opacity,translate] duration-300 ease-brand",
+                      "block border-b border-white/15 py-3.5 font-ui text-[1.25rem] font-medium transition-[opacity,translate] duration-300 ease-brand",
                       open ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0",
                       active && "text-gold-light",
                     )}

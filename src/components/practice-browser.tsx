@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { practiceAreas, practiceGroups } from "@/content/practice-areas";
 import type { PracticeGroup } from "@/content/types";
 import { cx } from "@/lib/format";
+import { ArrowIcon } from "./ui";
 
 type Filter = "all" | PracticeGroup;
 
@@ -115,9 +116,9 @@ export function PracticeBrowser() {
                       <span className="h4 group-hover:text-bordeaux">{p.title}</span>
                       <span
                         aria-hidden
-                        className="grid h-8 w-8 flex-none place-items-center rounded-full bg-blush text-sm text-bordeaux transition-[rotate,background-color,color] duration-200 group-hover:rotate-45 group-hover:bg-bordeaux group-hover:text-white"
+                        className="grid h-8 w-8 flex-none -rotate-45 place-items-center rounded-full bg-blush text-bordeaux transition-[rotate,background-color,color] duration-200 group-hover:rotate-0 group-hover:bg-bordeaux group-hover:text-white"
                       >
-                        ↗
+                        <ArrowIcon />
                       </span>
                     </span>
                     <span className="mt-2 block text-[0.9375rem] leading-relaxed text-stone">{p.summary}</span>
