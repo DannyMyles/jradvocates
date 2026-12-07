@@ -38,7 +38,7 @@ export default function TeamPage() {
             <h2 className="h2 mt-2">{lead.name}</h2>
             <p className="mt-1 text-stone">{lead.credentials}</p>
             {lead.experience && <p className="mt-2 text-sm font-semibold tracking-wide text-bordeaux">{lead.experience}</p>}
-            {lead.summary && <p className="lead mt-6 max-w-xl">{lead.summary}</p>}
+            {lead.summary && <p className="lead mt-6 max-w-2xl">{lead.summary}</p>}
             <div className="mt-8 flex flex-wrap items-center gap-x-7 gap-y-4">
               <ButtonLink href={`/team/${lead.slug}`}>Read her profile</ButtonLink>
               {lead.linkedin && <TextLink href={lead.linkedin}>LinkedIn</TextLink>}

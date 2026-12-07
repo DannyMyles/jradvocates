@@ -169,11 +169,11 @@ export function ContactForm() {
       {/* honeypot */}
       <input type="text" name="company" tabIndex={-1} autoComplete="off" className="absolute -left-[10000px] h-px w-px" aria-hidden />
       <div className="grid gap-2">
-        <label className="flex items-start gap-3 text-[0.9375rem] leading-snug text-body">
+        <label className="flex items-start gap-3 text-[1.0625rem] leading-snug text-body">
           <input type="checkbox" name="consent" value="yes" className="check" {...field("consent")} />
           <span>
             I agree that JR Advocates may use these details to reply to my enquiry, as described in our{" "}
-            <Link href="/privacy-policy" className="link text-[0.9375rem]" target="_blank">
+            <Link href="/privacy-policy" className="link text-[1.0625rem]" target="_blank">
               privacy policy
             </Link>
             .

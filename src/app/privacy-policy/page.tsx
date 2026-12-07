@@ -150,7 +150,7 @@ export default function PrivacyPolicyPage() {
         <div className="grid gap-10 border-t border-ink pt-10 md:grid-cols-[1fr_2.4fr] md:gap-16">
           <nav aria-label="On this page" className="md:sticky md:top-28 md:self-start">
             <p className="text-sm text-stone">On this page</p>
-            <ol className="mt-3 space-y-2 text-[0.9375rem] font-medium">
+            <ol className="mt-3 space-y-2 text-[1.0625rem] font-medium">
               {sections.map((s) => (
                 <li key={s.id}>
                   <a href={`#${s.id}`} className="decoration-bordeaux/40 underline-offset-4 hover:text-bordeaux hover:underline">
@@ -160,7 +160,7 @@ export default function PrivacyPolicyPage() {
               ))}
             </ol>
           </nav>
-          <div className="prose-jr max-w-[68ch] text-[1.0625rem] leading-[1.75] [&_section>*+*]:mt-[1.1em] [&>section:first-child>h2]:mt-0">
+          <div className="prose-jr max-w-[68ch] text-[1.125rem] leading-[1.75] [&_section>*+*]:mt-[1.1em] [&>section:first-child>h2]:mt-0">
             {sections.map((s) => (
               <section key={s.id} id={s.id} className="scroll-mt-28">
                 <h2>{s.title}</h2>

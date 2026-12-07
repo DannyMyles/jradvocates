@@ -46,7 +46,7 @@ export function PracticeBrowser() {
 
   const tab = (active: boolean) =>
     cx(
-      "border-b-2 pb-3 text-[0.9375rem] whitespace-nowrap transition-colors",
+      "border-b-2 pb-3 text-[1.0625rem] whitespace-nowrap transition-colors",
       active ? "border-bordeaux font-medium text-bordeaux" : "border-transparent text-stone hover:text-ink",
     );
 
@@ -121,7 +121,7 @@ export function PracticeBrowser() {
                         <ArrowIcon />
                       </span>
                     </span>
-                    <span className="mt-2 block text-[0.9375rem] leading-relaxed text-stone">{p.summary}</span>
+                    <span className="mt-2 block text-[1.0625rem] leading-relaxed text-stone">{p.summary}</span>
                   </Link>
                 </li>
               ))}
@@ -130,7 +130,7 @@ export function PracticeBrowser() {
         ))}
       </div>
 
-      <p className="mt-10 max-w-2xl text-body">
+      <p className="mt-10 max-w-3xl text-body">
         Not sure which area your matter falls under?{" "}
         <Link href="/contacts" className="link">
           Tell us about it

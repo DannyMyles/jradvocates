@@ -71,7 +71,7 @@ export default async function ServicePage({ params }: Props) {
         </ButtonLink>
         <a
           href={site.phoneHref}
-          className="ml-3 text-[0.9375rem] underline decoration-white/40 underline-offset-4 hover:decoration-white"
+          className="ml-3 text-[1.0625rem] underline decoration-white/40 underline-offset-4 hover:decoration-white"
         >
           {site.phone}
         </a>
@@ -80,7 +80,7 @@ export default async function ServicePage({ params }: Props) {
       <section className="section">
         <div className="container-page grid items-start gap-12 md:grid-cols-[1.6fr_1fr] md:gap-20">
           <div>
-            <Blocks blocks={body} className="text-[1.125rem] leading-[1.75]" />
+            <Blocks blocks={body} className="text-[1.1875rem] leading-[1.75]" />
 
             {helps.length > 0 && (
               <div className="mt-12">
@@ -88,8 +88,8 @@ export default async function ServicePage({ params }: Props) {
                 <ul className={cx("mt-5 grid gap-x-10 border-t border-ink", helps.some((h) => h.text) ? "" : "sm:grid-cols-2")}>
                   {helps.map((h) => (
                     <li key={h.title} className="border-b border-line py-4">
-                      <p className={h.text ? "h4" : "text-[1.0625rem] font-medium"}>{h.title}</p>
-                      {h.text && <p className="mt-2 text-[0.9375rem] text-body">{h.text}</p>}
+                      <p className={h.text ? "h4" : "text-[1.125rem] font-medium"}>{h.title}</p>
+                      {h.text && <p className="mt-2 text-[1.0625rem] text-body">{h.text}</p>}
                     </li>
                   ))}
                 </ul>
@@ -150,7 +150,7 @@ export default async function ServicePage({ params }: Props) {
                     <li key={r.slug}>
                       <Link
                         href={`/service/${r.slug}`}
-                        className="text-[1.0625rem] font-medium decoration-bordeaux/40 underline-offset-4 hover:text-bordeaux hover:underline"
+                        className="text-[1.125rem] font-medium decoration-bordeaux/40 underline-offset-4 hover:text-bordeaux hover:underline"
                       >
                         {r.title}
                       </Link>

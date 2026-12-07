@@ -88,7 +88,7 @@ export function Header() {
             />
           </Link>
 
-          <nav aria-label="Main" className="hidden gap-8 font-ui text-[0.875rem] font-medium xl:flex">
+          <nav aria-label="Main" className="hidden gap-6 font-ui text-[0.9375rem] font-medium whitespace-nowrap xl:flex 2xl:gap-8">
             {nav.map((item) => {
               const active = isActive(path, item.href);
               return (
@@ -109,7 +109,7 @@ export function Header() {
           </nav>
 
           <div className="flex items-center gap-5">
-            <a href={site.phoneHref} className="hidden text-sm whitespace-nowrap xl:inline">
+            <a href={site.phoneHref} className="hidden text-sm whitespace-nowrap min-[1400px]:inline">
               {site.phone.replace(" (0)", "")}
             </a>
             <Link
@@ -181,7 +181,7 @@ export function Header() {
                     {item.label}
                   </Link>
                   {item.href === "/practice-areas" && (
-                    <ul className="border-b border-white/15 py-1 pl-1 text-[0.9375rem] text-muted-dark">
+                    <ul className="border-b border-white/15 py-1 pl-1 text-[1.0625rem] text-muted-dark">
                       {practiceGroups.map((g) => (
                         <li key={g.id}>
                           <Link

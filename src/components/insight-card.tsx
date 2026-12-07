@@ -31,7 +31,7 @@ export function InsightRow({ item, compact }: { item: Insight; compact?: boolean
         <h3 className="h4 text-[1.2rem] decoration-bordeaux/40 underline-offset-4 group-hover:text-bordeaux group-hover:underline">
           {item.title}
         </h3>
-        {!compact && <p className="mt-2 line-clamp-2 max-w-3xl text-[0.9375rem] text-stone">{insightExcerpt(item)}</p>}
+        {!compact && <p className="mt-2 line-clamp-2 max-w-3xl text-[1.0625rem] text-stone">{insightExcerpt(item)}</p>}
       </div>
     </Link>
   );

@@ -26,7 +26,7 @@ export default function PracticeAreasPage() {
         <ButtonLink href="/contacts" variant="light">
           Book a consultation
         </ButtonLink>
-        <a href={site.phoneHref} className="ml-3 text-[0.9375rem] underline decoration-white/40 underline-offset-4 hover:decoration-white">
+        <a href={site.phoneHref} className="ml-3 text-[1.0625rem] underline decoration-white/40 underline-offset-4 hover:decoration-white">
           {site.phone}
         </a>
       </PhotoHeader>

@@ -29,7 +29,7 @@ export function QuickActions() {
 
   if (path === "/contacts") return null;
 
-  const item = "flex-1 py-3.5 text-center text-[0.9375rem] font-semibold";
+  const item = "flex-1 py-3.5 text-center text-[1.0625rem] font-semibold";
   return (
     <nav
       aria-label="Quick contact"

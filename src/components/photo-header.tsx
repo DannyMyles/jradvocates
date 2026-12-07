@@ -46,11 +46,11 @@ export function PhotoHeader({
       </div>
 
       <div className="container-page relative z-10 flex flex-col justify-end pt-[230px] pb-12 sm:pt-[290px] md:min-h-[clamp(500px,62svh,620px)] md:justify-center md:pt-[124px] md:pb-16">
-        <div className="max-w-[40rem]">
+        <div className="max-w-[46rem]">
           <Breadcrumbs dark items={crumbs} />
           {kicker && <p className="label">{kicker}</p>}
           <h1 className="h1">{title}</h1>
-          {intro && <div className="justify-body mt-5 max-w-[34rem] text-[1.0625rem] leading-relaxed text-[#eddcd9]">{intro}</div>}
+          {intro && <div className="justify-body mt-5 max-w-[40rem] text-[1.125rem] leading-relaxed text-[#eddcd9]">{intro}</div>}
           {children && <div className="mt-8 flex flex-wrap items-center gap-3">{children}</div>}
         </div>
       </div>

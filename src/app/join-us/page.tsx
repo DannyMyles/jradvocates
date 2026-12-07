@@ -47,7 +47,7 @@ export default function JoinPage() {
         <ButtonLink href={`mailto:${site.email}?subject=Application`} variant="light">
           Email your application
         </ButtonLink>
-        <a href="#pupillage" className="ml-3 text-[0.9375rem] underline decoration-white/40 underline-offset-4 hover:decoration-white">
+        <a href="#pupillage" className="ml-3 text-[1.0625rem] underline decoration-white/40 underline-offset-4 hover:decoration-white">
           About pupillage
         </a>
       </PhotoHeader>
@@ -58,7 +58,7 @@ export default function JoinPage() {
           <div>
             <Label>Life at JR Advocates</Label>
             <h2 className="h2">Our Culture</h2>
-            <div className="justify-body mt-6 max-w-2xl space-y-4 text-[1.0625rem] leading-relaxed text-body">
+            <div className="justify-body mt-6 max-w-3xl space-y-4 text-[1.125rem] leading-relaxed text-body">
               <p>
                 Our team comprises well-rounded, innovative people with bright legal minds who uphold the virtues of love and
                 respect in all they do.
@@ -84,7 +84,7 @@ export default function JoinPage() {
                 {String(i + 1).padStart(2, "0")}
               </span>
               <h3 className="h4 mt-4">{c.title}</h3>
-              <p className="mt-1.5 text-left text-[0.9375rem] leading-relaxed text-stone">{c.text}</p>
+              <p className="mt-1.5 text-left text-[1.0625rem] leading-relaxed text-stone">{c.text}</p>
             </li>
           ))}
         </ul>
@@ -99,7 +99,7 @@ export default function JoinPage() {
           </div>
           {openRoles.length === 0 ? (
             <div className="flex flex-col gap-6 rounded-2xl border border-[#d6ccc2] bg-white p-6 sm:flex-row sm:items-center sm:justify-between md:p-8">
-              <p className="max-w-xl text-[1.0625rem] leading-relaxed text-body">
+              <p className="max-w-2xl text-[1.125rem] leading-relaxed text-body">
                 There are no open roles at the moment. You are welcome to send a general application; we keep applications on
                 file and will contact you should a suitable opportunity arise.
               </p>
@@ -127,7 +127,7 @@ export default function JoinPage() {
             <div>
               <Label>For law graduates</Label>
               <h2 className="h2">Pupillage</h2>
-              <p className="mt-5 text-[1.0625rem] leading-relaxed text-[#eddcd9]">
+              <p className="mt-5 text-[1.125rem] leading-relaxed text-[#eddcd9]">
                 We offer a six-month pupillage programme that gives you exposure to all our practice areas and to the essential
                 non-legal work of running a law firm.
               </p>
@@ -154,7 +154,7 @@ export default function JoinPage() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-5 text-[0.9375rem] text-stone">
+              <p className="mt-5 text-[1.0625rem] text-stone">
                 To apply for pupillage in the following year, send your application by{" "}
                 <strong className="text-ink">30 September</strong>.
               </p>
@@ -171,7 +171,7 @@ export default function JoinPage() {
               <Label>Applications</Label>
               <h2 className="h2">How to Apply</h2>
             </div>
-            <p className="text-[1.0625rem] leading-relaxed text-body md:pt-10">
+            <p className="text-[1.125rem] leading-relaxed text-body md:pt-10">
               Your application should include at the minimum the four items below. Only shortlisted applicants will be
               contacted.
             </p>
@@ -180,12 +180,12 @@ export default function JoinPage() {
             {applicationItems.map((it, i) => (
               <li key={it} className="rounded-2xl border border-line bg-white p-6">
                 <span className="grid h-10 w-10 place-items-center rounded-full bg-bordeaux font-semibold text-white">{i + 1}</span>
-                <p className="mt-4 text-left text-[0.9375rem] leading-relaxed text-body">{it}</p>
+                <p className="mt-4 text-left text-[1.0625rem] leading-relaxed text-body">{it}</p>
               </li>
             ))}
           </ol>
           <div className="mt-10 flex flex-col gap-6 rounded-2xl border border-line bg-white p-6 md:flex-row md:items-center md:justify-between md:p-8">
-            <p className="max-w-2xl text-[1.0625rem] leading-relaxed text-body">
+            <p className="max-w-3xl text-[1.125rem] leading-relaxed text-body">
               Email it to{" "}
               <a href={`mailto:${site.email}`} className="link">
                 {site.email}

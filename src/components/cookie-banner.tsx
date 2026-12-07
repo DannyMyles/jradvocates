@@ -43,10 +43,10 @@ export function CookieBanner() {
       className="fixed inset-x-3 bottom-3 z-[55] animate-fade-up rounded-xl border border-line bg-white p-5 text-ink shadow-[0_2px_6px_rgba(28,26,25,0.06),0_24px_60px_-24px_rgba(52,16,13,0.45)] sm:p-6 md:right-auto md:bottom-6 md:left-6 md:max-w-[440px]"
     >
       <p className="font-serif text-[1.25rem] leading-tight">Cookies on this site</p>
-      <p className="mt-2 text-[0.9375rem] leading-relaxed text-body">
+      <p className="mt-2 text-[1.0625rem] leading-relaxed text-body">
         We only use cookies the site needs to work. With your permission we also show Google Maps, which sets its own
         cookies. You can change this at any time from “Cookie settings” at the bottom of every page.{" "}
-        <Link href="/privacy-policy" className="link text-[0.9375rem]">
+        <Link href="/privacy-policy" className="link text-[1.0625rem]">
           Privacy policy
         </Link>
       </p>

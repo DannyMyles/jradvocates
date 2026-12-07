@@ -94,8 +94,8 @@ export function WhatsAppWidget() {
             <Image src="/images/team/josephine-righa.jpg" alt="" fill sizes="44px" className="object-cover object-top" />
           </span>
           <div className="min-w-0 flex-1">
-            <p className="font-serif text-[1.125rem] leading-tight">JR Advocates</p>
-            <p className="mt-0.5 flex items-center gap-1.5 text-[0.8125rem] text-muted-dark">
+            <p className="font-serif text-[1.1875rem] leading-tight">JR Advocates</p>
+            <p className="mt-0.5 flex items-center gap-1.5 text-[0.875rem] text-muted-dark">
               <span aria-hidden className={cx("h-1.5 w-1.5 rounded-full", openNow ? "bg-[#7bd389]" : "bg-[#d9a0a5]")} />
               {openNow === null ? site.hours.label : openNow ? "Office open now · Mon–Fri, 8am–5pm" : "Office closed · we reply next business day"}
             </p>
@@ -114,7 +114,7 @@ export function WhatsAppWidget() {
         </div>
 
         <div className="px-5 pt-5 pb-5">
-          <p className="text-[0.9375rem] leading-relaxed text-body">
+          <p className="text-[1.0625rem] leading-relaxed text-body">
             Message us on WhatsApp and the right person will get back to you. What is it about?
           </p>
           <fieldset className="mt-4 grid gap-2">
@@ -123,7 +123,7 @@ export function WhatsAppWidget() {
               <label
                 key={t.label}
                 className={cx(
-                  "flex cursor-pointer items-center gap-3 rounded-[10px] border px-3.5 py-2.5 text-[0.9375rem] transition-colors",
+                  "flex cursor-pointer items-center gap-3 rounded-[10px] border px-3.5 py-2.5 text-[1.0625rem] transition-colors",
                   topic === i ? "border-bordeaux bg-blush/60 text-ink" : "border-line hover:border-[#b3a89e]",
                 )}
               >
@@ -143,7 +143,7 @@ export function WhatsAppWidget() {
             Start chat on WhatsApp
             <BtnBadge />
           </a>
-          <p className="mt-3 text-center text-[0.8125rem] text-stone">
+          <p className="mt-3 text-center text-[0.875rem] text-stone">
             Prefer to call?{" "}
             <a href={site.phoneHref} className="text-ink underline decoration-ink/30 underline-offset-3 hover:decoration-ink">
               {site.phone}

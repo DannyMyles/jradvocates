@@ -51,7 +51,7 @@ export default function Home() {
                 <h3 className="h4 mt-5">
                   <ValueTitle title={v.title} />
                 </h3>
-                <p className="mt-2 text-[0.9375rem] text-stone">{v.text}</p>
+                <p className="mt-2 text-[1.0625rem] text-stone">{v.text}</p>
               </li>
             ))}
           </ul>
@@ -122,7 +122,7 @@ export default function Home() {
                       <li key={p.slug}>
                         <Link
                           href={`/service/${p.slug}`}
-                          className="group flex items-center justify-between gap-4 py-3 font-serif text-[1.0625rem] leading-snug font-medium text-ink transition-colors hover:text-bordeaux"
+                          className="group flex items-center justify-between gap-4 py-3 font-serif text-[1.125rem] leading-snug font-medium text-ink transition-colors hover:text-bordeaux"
                         >
                           {p.title}
                           <ArrowIcon className="h-4 w-4 flex-none text-bordeaux/60 transition-transform duration-200 group-hover:translate-x-1 group-hover:text-bordeaux" />

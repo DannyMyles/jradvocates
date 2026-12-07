@@ -26,6 +26,12 @@
   --font-serif: var(--font-lora), Georgia, serif;
   --font-sans: Charter, "Bitstream Charter", var(--font-charter), Georgia, serif;
 
+  /* Text scale, one step up from Tailwind's defaults for comfortable reading. */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.1875rem;
+
   --radius-xs: 2px;
   --radius-sm: 3px;
 
@@ -87,7 +93,7 @@
 /* Reusable component classes: kept small, everything else is utilities. */
 @layer components {
   .container-page {
-    @apply mx-auto w-full max-w-[1440px] px-5 md:px-8 xl:px-11;
+    @apply mx-auto w-full max-w-[1600px] px-5 md:px-8 xl:px-10;
   }
   .section {
     @apply py-14 md:py-[72px];
@@ -95,26 +101,26 @@
 
   /* type */
   .display {
-    @apply font-display text-[clamp(2.4rem,4.6vw,4.1rem)] leading-[1.08] font-bold tracking-[-0.02em] text-pretty;
+    @apply font-display text-[clamp(2.6rem,5vw,4.4rem)] leading-[1.08] font-bold tracking-[-0.02em] text-pretty;
   }
   .h1 {
-    @apply font-display text-[clamp(2.1rem,3.9vw,3.4rem)] leading-[1.1] font-bold tracking-[-0.02em] text-balance;
+    @apply font-display text-[clamp(2.3rem,4.2vw,3.7rem)] leading-[1.1] font-bold tracking-[-0.02em] text-balance;
   }
   .h2 {
-    @apply font-display text-[clamp(1.7rem,2.7vw,2.4rem)] leading-[1.15] font-bold tracking-[-0.015em] text-balance;
+    @apply font-display text-[clamp(1.85rem,3vw,2.6rem)] leading-[1.15] font-bold tracking-[-0.015em] text-balance;
   }
   .h3 {
-    @apply font-serif text-[1.45rem] leading-[1.3] font-semibold;
+    @apply font-serif text-[1.6rem] leading-[1.3] font-semibold;
   }
   .h4 {
-    @apply font-serif text-[1.1875rem] leading-[1.35] font-semibold;
+    @apply font-serif text-[1.3125rem] leading-[1.35] font-semibold;
   }
   .lead {
-    @apply font-sans text-[1.1875rem] leading-[1.6] text-[#3d3735];
+    @apply font-sans text-[1.25rem] leading-[1.6] text-[#3d3735];
   }
   /* small italic kicker above headings */
   .label {
-    @apply mb-3 block font-ui text-[0.75rem] font-semibold tracking-[0.16em] text-bordeaux uppercase;
+    @apply mb-3 block font-ui text-[0.8125rem] font-semibold tracking-[0.16em] text-bordeaux uppercase;
   }
   .on-dark .label {
     @apply text-gold-light;
@@ -123,7 +129,7 @@
   /* buttons */
   /* Square-cornered buttons; an optional arrow badge sits at the right end (see ButtonLink). */
   .btn {
-    @apply inline-flex min-h-12 items-center justify-center gap-3 rounded-none border border-ink px-6 py-2 font-ui text-[0.875rem] font-semibold whitespace-nowrap text-ink transition-colors duration-200 hover:bg-ink hover:text-white disabled:cursor-not-allowed disabled:opacity-60;
+    @apply inline-flex min-h-12 items-center justify-center gap-3 rounded-none border border-ink px-6 py-2 font-ui text-[0.9375rem] font-semibold whitespace-nowrap text-ink transition-colors duration-200 hover:bg-ink hover:text-white disabled:cursor-not-allowed disabled:opacity-60;
   }
   .btn:has(.btn-badge) {
     @apply pr-2 pl-6;
@@ -167,7 +173,7 @@
   }
 
   .link {
-    @apply text-[0.9375rem] font-medium text-bordeaux underline decoration-bordeaux/35 underline-offset-4 transition-colors hover:decoration-bordeaux;
+    @apply text-[1.0625rem] font-medium text-bordeaux underline decoration-bordeaux/35 underline-offset-4 transition-colors hover:decoration-bordeaux;
   }
 
   /* media frame used for every photo */
@@ -204,13 +210,13 @@
     @apply text-ink;
   }
   .field-label {
-    @apply text-[0.875rem] font-medium text-ink;
+    @apply text-[0.9375rem] font-medium text-ink;
   }
   .field-hint {
     @apply font-normal text-stone;
   }
   .field-error {
-    @apply flex items-center gap-1.5 text-[0.8125rem] text-[#a3262f];
+    @apply flex items-center gap-1.5 text-[0.875rem] text-[#a3262f];
   }
   /* custom checkbox in the same language as the inputs */
   .check {
@@ -239,7 +245,7 @@
 
   /* long-form content (articles, practice areas, bios) */
   .prose-jr {
-    @apply max-w-[68ch] text-[#3d3735];
+    @apply max-w-[72ch] text-[#3d3735];
   }
   .prose-jr > * + * {
     @apply mt-[1.1em];

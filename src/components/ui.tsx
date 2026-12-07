@@ -208,7 +208,7 @@ export function PageHeader({
       <Breadcrumbs items={crumbs} />
       <div className="grid items-end gap-5 md:grid-cols-[1.25fr_1fr] md:gap-14">
         <h1 className="h1">{title}</h1>
-        {intro && <div className="text-[1.0625rem] leading-relaxed text-body">{intro}</div>}
+        {intro && <div className="text-[1.125rem] leading-relaxed text-body">{intro}</div>}
       </div>
       {children}
     </section>
@@ -235,7 +235,7 @@ export function ContactStrip({ title = "Speak to Us About Your Matter" }: { titl
               </IconBadge>
               Call
             </dt>
-            <dd className="mt-3 text-[1.0625rem] font-medium">
+            <dd className="mt-3 text-[1.125rem] font-medium">
               <a href={site.phoneHref} className="hover:text-bordeaux">
                 {site.phone}
               </a>
@@ -249,7 +249,7 @@ export function ContactStrip({ title = "Speak to Us About Your Matter" }: { titl
               </IconBadge>
               Email
             </dt>
-            <dd className="mt-3 text-[1.0625rem] font-medium [overflow-wrap:anywhere]">
+            <dd className="mt-3 text-[1.125rem] font-medium [overflow-wrap:anywhere]">
               <a href={`mailto:${site.email}`} className="hover:text-bordeaux">
                 {site.email}
               </a>
@@ -262,7 +262,7 @@ export function ContactStrip({ title = "Speak to Us About Your Matter" }: { titl
               </IconBadge>
               Visit
             </dt>
-            <dd className="mt-3 text-[1.0625rem] font-medium">
+            <dd className="mt-3 text-[1.125rem] font-medium">
               <a href={site.address.mapsUrl} target="_blank" rel="noopener noreferrer" className="hover:text-bordeaux">
                 {site.address.building}
               </a>

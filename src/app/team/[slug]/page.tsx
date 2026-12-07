@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getTeamMember, team } from "@/content/team";
-import { getPracticeArea } from "@/content/practice-areas";
 import { Blocks } from "@/components/blocks";
 import { ButtonLink, ContactStrip, Portrait, TextLink } from "@/components/ui";
 import { PhotoHeader } from "@/components/photo-header";
@@ -12,7 +11,7 @@ import { site } from "@/lib/site";
 type Props = { params: Promise<{ slug: string }> };
 
 /** One body style and one section-heading style for every profile, so typography never mismatches. */
-const bodyText = "text-[1.0625rem] leading-[1.75] text-body";
+const bodyText = "text-[1.125rem] leading-[1.75] text-body";
 const sectionHeading = "h3";
 
 /** "18+ years of legal work experience" -> { figure: "18+", label: "years of legal work experience" } */
@@ -37,7 +36,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function ProfilePage({ params }: Props) {
   const m = getTeamMember((await params).slug);
   if (!m) notFound();
-  const focus = m.focus.map((s) => getPracticeArea(s)).filter((p) => p !== undefined);
   const others = team.filter((t) => t.slug !== m.slug);
   const exp = splitExperience(m.experience);
 
@@ -65,7 +63,7 @@ export default async function ProfilePage({ params }: Props) {
             {exp && (
               <p className="flex items-baseline gap-3">
                 <span className="font-display text-[2.6rem] leading-none text-gold-light">{exp.figure}</span>
-                <span className="text-[1.0625rem] text-white">{exp.label}</span>
+                <span className="text-[1.125rem] text-white">{exp.label}</span>
               </p>
             )}
             {m.credentials && <p className="mt-3 text-[#eddcd9]">{m.credentials}</p>}
@@ -83,7 +81,7 @@ export default async function ProfilePage({ params }: Props) {
             href={m.linkedin}
             target="_blank"
             rel="noopener noreferrer"
-            className="ml-3 text-[0.9375rem] underline decoration-white/40 underline-offset-4 hover:decoration-white"
+            className="ml-3 text-[1.0625rem] underline decoration-white/40 underline-offset-4 hover:decoration-white"
           >
             View on LinkedIn
           </a>
@@ -185,19 +183,6 @@ export default async function ProfilePage({ params }: Props) {
                     </div>
                   )}
                 </dl>
-              </div>
-            )}
-
-            {focus.length > 0 && (
-              <div className="mt-12">
-                <h2 className={sectionHeading}>Practice Focus</h2>
-                <ul className="mt-4 space-y-2">
-                  {focus.map((p) => (
-                    <li key={p.slug}>
-                      <TextLink href={`/service/${p.slug}`}>{p.title}</TextLink>
-                    </li>
-                  ))}
-                </ul>
               </div>
             )}
 

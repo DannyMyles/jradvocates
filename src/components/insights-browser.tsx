@@ -41,7 +41,7 @@ export function InsightsBrowser() {
               aria-selected={tab === t.id}
               onClick={() => setTab(t.id)}
               className={cx(
-                "border-b-2 pb-3 text-[0.9375rem] whitespace-nowrap transition-colors",
+                "border-b-2 pb-3 text-[1.0625rem] whitespace-nowrap transition-colors",
                 tab === t.id ? "border-bordeaux font-medium text-bordeaux" : "border-transparent text-stone hover:text-ink",
               )}
             >

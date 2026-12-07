@@ -148,7 +148,7 @@ export function HeroSlides({ slides }: { slides: HeroSlide[] }) {
       </div>
 
       <div className="container-page relative z-10 flex min-h-[100svh] flex-col justify-end pt-[40svh] pb-10 md:min-h-[min(860px,100svh)] md:justify-center md:pt-[120px] md:pb-14">
-        <div className="max-w-[42rem]">
+        <div className="max-w-[48rem]">
           {/* Every slide shares one grid cell, so the block keeps a stable height */}
           <div className="grid overflow-hidden" aria-live={playing ? "off" : "polite"}>
             {slides.map((s, i) => {
@@ -165,7 +165,7 @@ export function HeroSlides({ slides }: { slides: HeroSlide[] }) {
                 >
                   <p className="label">{s.kicker}</p>
                   <Heading className="display">{s.title}</Heading>
-                  <p className="mt-6 max-w-[34rem] text-[1.0625rem] leading-relaxed text-[#eddcd9]">{s.text}</p>
+                  <p className="mt-6 max-w-[40rem] text-[1.125rem] leading-relaxed text-[#eddcd9]">{s.text}</p>
                 </div>
               );
             })}
@@ -224,11 +224,11 @@ export function HeroSlides({ slides }: { slides: HeroSlide[] }) {
             </button>
           </div>
 
-          <ul className="mt-8 space-y-2 border-t border-white/15 pt-6 text-[0.9375rem] text-[#ead8d5]">
+          <ul className="mt-8 space-y-2 border-t border-white/15 pt-6 text-[1.0625rem] text-[#ead8d5]">
             {awards.map((a) => (
               <li key={a.title}>
                 <Link href={a.href} className="hover:text-white">
-                  <span className="font-serif text-[1.0625rem] text-white">{a.title}</span>
+                  <span className="font-serif text-[1.125rem] text-white">{a.title}</span>
                   <span className="text-muted-dark"> · {a.label.replace(" · Nominee", ", nominee")}</span>
                 </Link>
               </li>
