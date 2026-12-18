@@ -165,7 +165,7 @@ export function HeroSlides({ slides }: { slides: HeroSlide[] }) {
                 >
                   <p className="label">{s.kicker}</p>
                   <Heading className="display">{s.title}</Heading>
-                  <p className="mt-6 max-w-[40rem] text-[1.125rem] leading-relaxed text-[#eddcd9]">{s.text}</p>
+                  <p className="mt-6 max-w-[40rem] text-[1.0625rem] sm:text-[1.125rem] leading-relaxed text-[#eddcd9]">{s.text}</p>
                 </div>
               );
             })}

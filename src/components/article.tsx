@@ -60,7 +60,7 @@ export function Article({ category, slug }: { category: InsightCategory; slug: s
           <Photo src={a.image} alt="Josephine L. M. Righa" className="mx-auto mt-10 aspect-[16/9] max-w-[960px]" position="center 20%" sizes="(max-width: 960px) 100vw, 960px" priority />
         )}
         <div className="mx-auto mt-10 max-w-[780px] border-t border-ink pt-10">
-          <Blocks blocks={a.body} className="text-[1.1875rem] leading-[1.8]" />
+          <Blocks blocks={a.body} className="text-[1.125rem] sm:text-[1.1875rem] leading-[1.8]" />
 
           <p className="mt-12 border-t border-line pt-6 text-body">
             {area ? (

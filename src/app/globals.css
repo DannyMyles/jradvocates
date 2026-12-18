@@ -51,7 +51,7 @@
     -webkit-text-size-adjust: 100%;
   }
   body {
-    @apply bg-white font-sans text-base leading-[1.65] text-ink antialiased;
+    @apply bg-white font-sans text-base leading-[1.65] text-ink antialiased sm:text-[1.125rem];
     font-kerning: normal;
     font-feature-settings: "kern", "liga", "calt";
     text-rendering: optimizeLegibility;

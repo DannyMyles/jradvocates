@@ -11,7 +11,7 @@ import { site } from "@/lib/site";
 type Props = { params: Promise<{ slug: string }> };
 
 /** One body style and one section-heading style for every profile, so typography never mismatches. */
-const bodyText = "text-[1.125rem] leading-[1.75] text-body";
+const bodyText = "text-[1.0625rem] sm:text-[1.125rem] leading-[1.75] text-body";
 const sectionHeading = "h3";
 
 /** "18+ years of legal work experience" -> { figure: "18+", label: "years of legal work experience" } */

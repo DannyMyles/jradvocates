@@ -160,7 +160,7 @@ export default function PrivacyPolicyPage() {
               ))}
             </ol>
           </nav>
-          <div className="prose-jr max-w-[68ch] text-[1.125rem] leading-[1.75] [&_section>*+*]:mt-[1.1em] [&>section:first-child>h2]:mt-0">
+          <div className="prose-jr max-w-[68ch] text-[1.0625rem] sm:text-[1.125rem] leading-[1.75] [&_section>*+*]:mt-[1.1em] [&>section:first-child>h2]:mt-0">
             {sections.map((s) => (
               <section key={s.id} id={s.id} className="scroll-mt-28">
                 <h2>{s.title}</h2>

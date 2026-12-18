@@ -208,7 +208,7 @@ export function PageHeader({
       <Breadcrumbs items={crumbs} />
       <div className="grid items-end gap-5 md:grid-cols-[1.25fr_1fr] md:gap-14">
         <h1 className="h1">{title}</h1>
-        {intro && <div className="text-[1.125rem] leading-relaxed text-body">{intro}</div>}
+        {intro && <div className="text-[1.0625rem] sm:text-[1.125rem] leading-relaxed text-body">{intro}</div>}
       </div>
       {children}
     </section>

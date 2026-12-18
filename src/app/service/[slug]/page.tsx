@@ -80,7 +80,7 @@ export default async function ServicePage({ params }: Props) {
       <section className="section">
         <div className="container-page grid items-start gap-12 md:grid-cols-[1.6fr_1fr] md:gap-20">
           <div>
-            <Blocks blocks={body} className="text-[1.1875rem] leading-[1.75]" />
+            <Blocks blocks={body} className="text-[1.125rem] sm:text-[1.1875rem] leading-[1.75]" />
 
             {helps.length > 0 && (
               <div className="mt-12">
