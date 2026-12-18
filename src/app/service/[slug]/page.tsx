@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getPracticeArea, practiceAreas, practiceGroups } from "@/content/practice-areas";
+import { getPracticeArea, practiceAreas } from "@/content/practice-areas";
 import { insights } from "@/content/insights";
 import { team } from "@/content/team";
 import { Blocks } from "@/components/blocks";
@@ -30,7 +30,6 @@ export default async function ServicePage({ params }: Props) {
   const area = getPracticeArea((await params).slug);
   if (!area) notFound();
 
-  const group = practiceGroups.find((g) => g.id === area.group)!;
   const related = practiceAreas.filter((p) => p.group === area.group && p.slug !== area.slug).slice(0, 3);
   const articles = insights.filter((i) => i.practiceArea === area.slug).slice(0, 2);
   const lead = team[0];
@@ -60,7 +59,6 @@ export default async function ServicePage({ params }: Props) {
       <PhotoHeader
         crumbs={[
           { href: "/practice-areas", label: "Practice Areas" },
-          { href: `/practice-areas#${group.id}`, label: group.label },
         ]}
         title={area.title}
         intro={area.summary}

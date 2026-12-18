@@ -4,6 +4,9 @@ import { team } from "@/content/team";
 import { ButtonLink, ContactStrip, Photo, Portrait, TextLink } from "@/components/ui";
 import { PhotoHeader } from "@/components/photo-header";
 
+/** Rebuilt daily so years-of-experience figures stay current (see yearsSince in content/team.ts). */
+export const revalidate = 86400;
+
 export const metadata: Metadata = {
   title: "Our Team",
   description: "Meet the JR Advocates team: our Managing Partner, financial and tax consultant, and client-relations staff.",

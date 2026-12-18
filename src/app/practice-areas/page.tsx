@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { practiceAreas, practiceGroups } from "@/content/practice-areas";
+import { practiceAreas } from "@/content/practice-areas";
 import { PracticeBrowser } from "@/components/practice-browser";
 import { ButtonLink, ContactStrip } from "@/components/ui";
 import { PhotoHeader } from "@/components/photo-header";
@@ -16,7 +16,7 @@ export default function PracticeAreasPage() {
     <>
       <PhotoHeader
         crumbs={[{ href: "/", label: "Home" }, { label: "Practice Areas" }]}
-        kicker={`${practiceAreas.length} areas of practice across ${practiceGroups.length} groups`}
+        kicker={`${practiceAreas.length} areas of practice`}
         title="Practice Areas"
         intro="We bring to the table a combination of deep industry knowledge and expert perspectives from other industries."
         image="/images/photos/practice-hero.jpg"

@@ -22,7 +22,7 @@ export const practiceGroups: { id: PracticeGroup; label: string; short: string }
   { id: "governance", label: "Governance and Audit", short: "Governance" },
   { id: "finance", label: "Finance and Investment", short: "Finance" },
   { id: "people", label: "People and Property", short: "People & Property" },
-  { id: "advisory", label: "Advisory and Resolution", short: "Advisory" },
+  { id: "advisory", label: "Dispute Resolution and Advisory", short: "Dispute Resolution" },
   { id: "other", label: "Other Services", short: "Other" },
 ];
 

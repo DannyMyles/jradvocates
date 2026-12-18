@@ -8,6 +8,9 @@ import { PhotoHeader } from "@/components/photo-header";
 import { JsonLd, firmId } from "@/lib/structured-data";
 import { site } from "@/lib/site";
 
+/** Rebuilt daily so years-of-experience figures stay current (see yearsSince in content/team.ts). */
+export const revalidate = 86400;
+
 type Props = { params: Promise<{ slug: string }> };
 
 /** One body style and one section-heading style for every profile, so typography never mismatches. */

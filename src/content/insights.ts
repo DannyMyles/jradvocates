@@ -25,7 +25,7 @@ export const insights: Insight[] = [
   {
     "slug": "nairobi-legal-award-2023-commercial-practitioner-of-the-year",
     "category": "updates-announcements",
-    "title": "Nairobi Legal Awards 2023: nominated for Commercial Practitioner of the Year",
+    "title": "Nairobi Legal Awards 2023: 2nd Runner-Up, Commercial Practitioner of the Year",
     "date": "2023-08-30",
     "image": "/images/team/josephine-righa-2023.jpg",
     "readingMinutes": 1,

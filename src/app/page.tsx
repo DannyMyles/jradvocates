@@ -1,14 +1,14 @@
 import Image from "next/image";
-import Link from "next/link";
 import { values } from "@/lib/site";
 import { cx } from "@/lib/format";
 import { heroSlides, partnerMessage, testimonials, welcome } from "@/content/home";
-import { practiceAreas, practiceGroups } from "@/content/practice-areas";
+import { practiceAreas } from "@/content/practice-areas";
+import { PracticeCard } from "@/components/practice-card";
 import { insights } from "@/content/insights";
 import { Testimonials } from "@/components/testimonials";
 import { HeroSlides } from "@/components/hero-slides";
 import { InsightRow } from "@/components/insight-card";
-import { ArrowIcon, ButtonLink, ContactStrip, Label, Photo, TextLink, ValueTitle } from "@/components/ui";
+import { ButtonLink, ContactStrip, Label, Photo, TextLink, ValueTitle } from "@/components/ui";
 
 const latest = [
   insights[0],
@@ -91,7 +91,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Practice areas: one card per group */}
+      {/* Practice areas: a card listing, no grouping (first six; the rest on /practice-areas) */}
       <section className="section bg-ivory">
         <div className="container-page">
           <div className="grid gap-6 md:grid-cols-[1fr_1.2fr] md:gap-16">
@@ -100,42 +100,15 @@ export default function Home() {
               We bring to the table a combination of deep industry knowledge and expert perspectives from other industries.
             </p>
           </div>
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {practiceGroups.map((g, gi) => {
-              const items = practiceAreas.filter((p) => p.group === g.id);
-              return (
-                <div
-                  key={g.id}
-                  className="group/card relative flex flex-col overflow-hidden rounded-2xl border border-line bg-white p-6 transition-[box-shadow,border-color,translate] duration-300 hover:-translate-y-0.5 hover:border-bordeaux/30 hover:shadow-[0_22px_44px_-30px_rgba(116,36,31,0.45)] md:p-7"
-                >
-                  <div className="flex items-start justify-between gap-4">
-                    <div>
-                      <p className="text-xs font-semibold tracking-[0.14em] text-bordeaux uppercase">{String(gi + 1).padStart(2, "0")}</p>
-                      <h3 className="mt-2 font-serif text-[1.35rem] leading-tight font-semibold">{g.label}</h3>
-                    </div>
-                    <span className="mt-1 rounded-full bg-blush px-2.5 py-1 text-xs font-semibold text-bordeaux">
-                      {items.length} {items.length === 1 ? "area" : "areas"}
-                    </span>
-                  </div>
-                  <ul className="mt-5 divide-y divide-line border-t border-line">
-                    {items.map((p) => (
-                      <li key={p.slug}>
-                        <Link
-                          href={`/service/${p.slug}`}
-                          className="group flex items-center justify-between gap-4 py-3 font-serif text-[1.125rem] leading-snug font-medium text-ink transition-colors hover:text-bordeaux"
-                        >
-                          {p.title}
-                          <ArrowIcon className="h-4 w-4 flex-none text-bordeaux/60 transition-transform duration-200 group-hover:translate-x-1 group-hover:text-bordeaux" />
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              );
-            })}
-          </div>
+          <ul className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {practiceAreas.slice(0, 6).map((p) => (
+              <li key={p.slug}>
+                <PracticeCard area={p} />
+              </li>
+            ))}
+          </ul>
           <div className="mt-10">
-            <ButtonLink href="/practice-areas">All practice areas</ButtonLink>
+            <ButtonLink href="/practice-areas">All {practiceAreas.length} practice areas</ButtonLink>
           </div>
         </div>
       </section>

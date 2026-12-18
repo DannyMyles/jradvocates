@@ -6,6 +6,9 @@ import { team } from "@/content/team";
 import { ContactStrip, Label, Portrait, TextLink, RipeMark, ValueTitle } from "@/components/ui";
 import { PhotoHeader } from "@/components/photo-header";
 
+/** Rebuilt daily so years-of-experience figures stay current (see yearsSince in content/team.ts). */
+export const revalidate = 86400;
+
 export const metadata: Metadata = {
   title: "About Us",
   description:

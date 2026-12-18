@@ -5,7 +5,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { nav, site } from "@/lib/site";
-import { practiceGroups } from "@/content/practice-areas";
 import { cx } from "@/lib/format";
 import { BtnBadge } from "./ui";
 
@@ -180,28 +179,6 @@ export function Header() {
                   >
                     {item.label}
                   </Link>
-                  {item.href === "/practice-areas" && (
-                    <ul className="border-b border-white/15 py-1 pl-1 text-[1.0625rem] text-muted-dark">
-                      {practiceGroups.map((g) => (
-                        <li key={g.id}>
-                          <Link
-                            href={`/practice-areas#${g.id}`}
-                            onClick={(e) => {
-                              setOpen(false);
-                              // Already on the page: set the hash natively so the filter's hashchange listener fires.
-                              if (path === "/practice-areas") {
-                                e.preventDefault();
-                                window.location.hash = g.id;
-                              }
-                            }}
-                            className="block py-2.5 hover:text-white"
-                          >
-                            {g.label}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
                 </li>
               );
             })}

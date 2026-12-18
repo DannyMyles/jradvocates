@@ -93,7 +93,7 @@ export const values = [
 
 export const awards = [
   {
-    label: "Nairobi Legal Awards 2023 · Nominee",
+    label: "Nairobi Legal Awards 2023 · 2nd Runner-Up",
     title: "Commercial Practitioner of the Year",
     href: "/updates-announcements/nairobi-legal-award-2023-commercial-practitioner-of-the-year",
   },

@@ -28,6 +28,19 @@ export type TeamMember = {
   focus: string[];
 };
 
+/** Whole years since a start year, so experience figures move on by themselves each January. */
+export function yearsSince(start: number, now = new Date()): number {
+  return now.getFullYear() - start;
+}
+
+/** "18+ years of legal work experience", counted from the year the person started. */
+function experience(start: number, label = "years of experience"): string {
+  return `${yearsSince(start)}+ ${label}`;
+}
+
+/** Career start years behind the experience figures (as at 2026: Josephine 18, Geoffrey 20, Salome 16, Joan 6). */
+const STARTED = { josephine: 2008, geoffrey: 2006, salome: 2010, joan: 2020 } as const;
+
 export const team: TeamMember[] = [
   {
     "slug": "josephine-l-m-righa",
@@ -41,7 +54,7 @@ export const team: TeamMember[] = [
     "bio": [
       {
         "type": "p",
-        "text": "Ms. Righa has over 18 years of legal work experience, having graduated in the year 2008 with a Bachelors of Laws Degree from the Catholic University of Eastern Africa. She thereafter worked for Coca-Cola Central East & West Africa Limited as a Legal Assistant for the years 2009 to 2010."
+        "text": `Ms. Righa has over ${yearsSince(STARTED.josephine)} years of legal work experience, having graduated in the year 2008 with a Bachelors of Laws Degree from the Catholic University of Eastern Africa. She thereafter worked for Coca-Cola Central East & West Africa Limited as a Legal Assistant for the years 2009 to 2010.`
       },
       {
         "type": "p",
@@ -49,7 +62,7 @@ export const team: TeamMember[] = [
       },
       {
         "type": "p",
-        "text": "In 2019, she founded JR Advocates, where she is the Managing Partner. In June 2024, she joined Jaguar Petroleum Limited as COO, doubling up as Head of Legal of the JPL Group structure."
+        "text": "In 2019, she founded JR Advocates, where she is the Managing Partner. In 2026, she joined Jaguar Petroleum Limited as COO, doubling up as Head of Legal of the JPL Group structure."
       },
       {
         "type": "p",
@@ -80,12 +93,12 @@ export const team: TeamMember[] = [
     ],
     "timeline": [
       {
-        "year": "2024 – To date",
-        "text": "COO / Head of Legal, Jaguar Petroleum Limited"
-      },
-      {
         "year": "2019 – To date",
         "text": "Founder and Managing Partner, JR Advocates"
+      },
+      {
+        "year": "2026 – To date",
+        "text": "COO / Head of Legal, Jaguar Petroleum Limited"
       },
       {
         "year": "2014 – 2019",
@@ -101,11 +114,11 @@ export const team: TeamMember[] = [
       }
     ],
     "focus": [],
-    "experience": "18+ years of legal work experience",
+    "experience": experience(STARTED.josephine, "years of legal work experience"),
     "awards": [
       {
         "year": "2023",
-        "text": "Nominated, Commercial Practitioner of the Year, Nairobi Legal Awards"
+        "text": "2nd Runner-Up, Commercial Practitioner of the Year, Nairobi Legal Awards"
       },
       {
         "year": "2023",
@@ -117,14 +130,38 @@ export const team: TeamMember[] = [
     "slug": "joan-musyoka",
     "name": "Joan Musyoka",
     "role": "Senior Associate",
-    "credentials": "",
+    "credentials": "LL.B (Hons), Dip. KSL",
+    "image": "/images/team/joan-musyoka.jpg",
+    "profileImage": "/images/team/joan-musyoka.jpg",
     "phone": "+254 704 121708",
+    "email": "jmusyoka@jradvocates.com",
     "linkedin": null,
-    "bio": [],
-    "highlights": [],
+    "bio": [
+      {
+        "type": "p",
+        "text": "Joan Musyoka is an Advocate of the High Court of Kenya whose practice focuses on commercial and corporate law, intellectual property and legal advisory. She holds a Bachelor of Laws (LL.B.) degree from Kenyatta University, where she graduated in 2023 with Second Class Honours (Upper Division). She subsequently completed her Advocates Training Programme at the Kenya School of Law, graduating with Distinction."
+      },
+      {
+        "type": "p",
+        "text": "Joan advises individual and corporate clients on a range of legal matters, including business establishment and structuring, commercial transactions, contract drafting and review, regulatory compliance, corporate governance and intellectual property protection. She works closely with clients to understand their business objectives, identify potential legal risks and provide practical legal solutions that support their operations and commercial interests."
+      },
+      {
+        "type": "p",
+        "text": "Her professional experience spans The Office of the Director of Public Prosecutions (ODPP) and the Judiciary, as well as pupillage at the Parliament of Kenya. This exposure has equipped her with a broad understanding of the Kenyan legal system, the administration of justice and legislative processes, which informs her approach to legal research, analysis and advisory work."
+      },
+      {
+        "type": "p",
+        "text": "Ms. Musyoka brings diligence, sound legal reasoning and attention to detail to her work. She believes that effective legal representation goes beyond interpreting the law; it requires understanding the client’s objectives, anticipating challenges and providing timely, commercially sound advice. She is committed to delivering legal services with professionalism, integrity and a clear appreciation of the trust clients place in their legal counsel."
+      }
+    ],
+    "highlights": [
+      "LL.B (Hons), Kenyatta University",
+      "Dip. KSL (Distinction)",
+      "Advocate of the High Court of Kenya"
+    ],
     "timeline": [],
     "focus": [],
-    "experience": "6+ years of experience"
+    "experience": experience(STARTED.joan)
   },
   {
     "slug": "geoffrey-gitau",
@@ -149,7 +186,7 @@ export const team: TeamMember[] = [
       },
       {
         "type": "p",
-        "text": "CPA Gitau, has over 20 years’ wealth of experience in Accounting, Auditing, Tax Advisory and Finance and can efficiently explain tax laws and strategies in a way that is accessible and easy for JR Advocates clients to understand."
+        "text": `CPA Gitau, has over ${yearsSince(STARTED.geoffrey)} years’ wealth of experience in Accounting, Auditing, Tax Advisory and Finance and can efficiently explain tax laws and strategies in a way that is accessible and easy for JR Advocates clients to understand.`
       },
       {
         "type": "p",
@@ -162,7 +199,7 @@ export const team: TeamMember[] = [
       "banking-and-finance",
       "investments-law"
     ],
-    "experience": "20+ years of experience"
+    "experience": experience(STARTED.geoffrey)
   },
   {
     "slug": "salome-n-kariuki-relationship-manager",
@@ -175,7 +212,7 @@ export const team: TeamMember[] = [
     "bio": [
       {
         "type": "p",
-        "text": "Ms. Kariuki is a personable and astute relationship manager with over 16 years’ experience working in busy legal environments. The highly organized professional has excelled in providing unparalleled support to cross-functional teams with the aim to increase customer satisfaction through process improvements."
+        "text": `Ms. Kariuki is a personable and astute relationship manager with over ${yearsSince(STARTED.salome)} years’ experience working in busy legal environments. The highly organized professional has excelled in providing unparalleled support to cross-functional teams with the aim to increase customer satisfaction through process improvements.`
       },
       {
         "type": "p",
@@ -201,7 +238,7 @@ export const team: TeamMember[] = [
     "highlights": [],
     "timeline": [],
     "focus": [],
-    "experience": "16+ years of experience"
+    "experience": experience(STARTED.salome)
   }
 ];
 

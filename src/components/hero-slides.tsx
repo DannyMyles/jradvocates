@@ -229,7 +229,7 @@ export function HeroSlides({ slides }: { slides: HeroSlide[] }) {
               <li key={a.title}>
                 <Link href={a.href} className="hover:text-white">
                   <span className="font-serif text-[1.125rem] text-white">{a.title}</span>
-                  <span className="text-muted-dark"> · {a.label.replace(" · Nominee", ", nominee")}</span>
+                  <span className="text-muted-dark"> · {a.label.replace(" · ", ", ")}</span>
                 </Link>
               </li>
             ))}
